@@ -18,6 +18,3 @@ This is the official documentation for the **Overseerr Android Client**, a nativ
 * **Request Management**: Browse and request movies and TV shows.
 * **Native Performance**: Built with Kotlin and Jetpack Compose for a smooth user experience.
 * **Secure**: Uses best practices for API key management and configuration.
-
----
-_This documentation is maintained in the `docs/` folder of the repository. You can view it here or sync it to the project's GitHub Wiki._
