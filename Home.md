@@ -4,14 +4,14 @@ This is the official documentation for the **Overseerr Android Client**, a nativ
 
 ## 🚀 Getting Started
 
-* **[Setup Guide](Setup.md)**: Steps to configure your development environment and build the app.
-* **[Architecture](Architecture.md)**: Understand the technical design, including Kotlin Multiplatform and Jetpack Compose.
-* **[Contributing](Contributing.md)**: Guidelines for code style, commits, and submitting pull requests.
+* **[Setup Guide](Setup)**: Steps to configure your development environment and build the app.
+* **[Architecture](Architecture)**: Understand the technical design, including Kotlin Multiplatform and Jetpack Compose.
+* **[Contributing](Contributing)**: Guidelines for code style, commits, and submitting pull requests.
 
 ## 🛠 CI/CD & Automation
 
-* **[CI/CD Workflows](CI_CD.md)**: Details on our GitHub Actions pipelines for testing and deployment.
-* **[Troubleshooting](Troubleshooting.md)**: Solutions for common build and configuration issues.
+* **[CI/CD Workflows](CI_CD)**: Details on our GitHub Actions pipelines for testing and deployment.
+* **[Troubleshooting](Troubleshooting)**: Solutions for common build and configuration issues.
 
 ## 📱 Features
 

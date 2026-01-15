@@ -11,7 +11,7 @@ Common issues and how to resolve them.
 
 1. Check `androidApp/src/debug/google-services.json`.
 2. Check `androidApp/src/release/google-services.json`.
-3. Read the [Setup Guide](Setup.md) for instructions on how to obtain these files.
+3. Read the [Setup Guide](Setup) for instructions on how to obtain these files.
 
 ### `Lint Error: AppLinkUrlError`
 

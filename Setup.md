@@ -62,4 +62,4 @@ You can build the app using Gradle wrapper:
 
 ## Common Issues
 
-If you encounter `File google-services.json is missing`, ensure you have placed the files in the correct directories as described above. See [Troubleshooting](Troubleshooting.md) for more details.
+If you encounter `File google-services.json is missing`, ensure you have placed the files in the correct directories as described above. See [Troubleshooting](Troubleshooting) for more details.
