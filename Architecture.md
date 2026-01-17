@@ -45,6 +45,6 @@ The app follows **Clean Architecture** principles + **MVVM** (Model-View-ViewMod
 
 (As of Jan 2026)
 
-* **Compose BOM**: 2026.01.00
-* **Kotlin**: 2.1.0+
-* **Gradle**: 8.14.2+
+* **Compose Multiplatform**: 1.10.0+
+* **Kotlin**: 2.3.0
+* **Gradle**: 9.2.1

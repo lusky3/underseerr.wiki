@@ -13,7 +13,9 @@ This is the official documentation for the **Overseerr Android Client**, a nativ
 * **[CI/CD Workflows](CI_CD)**: Details on our GitHub Actions pipelines for testing and deployment.
 * **[Troubleshooting](Troubleshooting)**: Solutions for common build and configuration issues.
 
-## 📱 Features
+## 📱 Features & Usage
+
+For a detailed walkthrough, see the **[User Guide](User_Guide)**.
 
 * **Request Management**: Browse and request movies and TV shows.
 * **Native Performance**: Built with Kotlin and Jetpack Compose for a smooth user experience.
