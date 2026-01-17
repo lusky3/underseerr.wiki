@@ -1,57 +1,104 @@
 # User Guide
 
-This guide explains how to use the Overseerr Android Client to manage your media requests.
+This guide describes the complete feature set of the Overseerr Android Client.
 
-## 1. Getting Started
+## 1. Setup & Authentication
 
-### Login
+### Server Configuration
 
-When you launch the app for the first time, you will be prompted to log in.
+There are two ways to connect your Overseerr instance:
 
-* **Server URL**: Enter the URL of your Overseerr instance (e.g., `https://overseerr.mydomain.com`).
-* **Log in with Plex**: Authenticate using your Plex credentials.
+* **Manual Entry**: Enter your Overseerr URL (e.g., `https://overseerr.example.com`) on the welcome screen.
+* **Deep Linking**: Click a structured link to auto-configure the app.
+  * Format: `lusk://setup?server=https://your-domain.com`
 
-## 2. Browsing Media (Discovery)
+### Authentication
 
-The **Discover** tab allows you to explore movies and TV shows.
+* **Plex Login**: Tap "Log in with Plex". You will be redirected to the Plex auth page.
+* **App Lock**: If configured, you may be asked to authenticate with Biometrics (fingerprint/face) upon opening the app.
 
-* **Trending**: See what is currently popular.
-* **Search**: Use the search bar to find specific titles.
-* **Recommendations**: Personalized suggestions based on your history.
+## 2. Dashboard & Discovery
+
+The **Discover** tab is your home screen, featuring:
+
+* **Trending**: Popular Movies and TV Shows.
+* **Recommendations**: Content suggested based on your Plex watch history.
+* **Search**: Tap the search icon to query TMDB for ANY content (even if not on your server).
 
 ## 3. Submitting Requests
 
-Found something you want to watch?
+1. **Select Media**: Tap on any poster to view details (Plot, Cast, Rating).
+2. **Request**: Tap the **Request** button.
+3. **Configuration** (if required):
+    * **Quality Profile**: Select target quality (e.g., Ultra-HD).
+    * **Root Folder**: Choose the library path on your server.
+    * **Language**: Select audio/subtitle preferences.
+    * **Seasons**: Request specific seasons (for TV).
+4. **Submit**: Confirm to send the request to Overseerr.
 
-1. Tap on the media poster to view details.
-2. Tap the **Request** button.
-3. **Select Options** (if available/configured):
-    * **Quality Profile**: Choose specific quality (e.g., HD-720p, Ultra-HD-4K).
-    * **Root Folder**: Select destination folder on your server.
-    * **Language Profile**: Preferred audio/subtitle language.
-    * **Seasons**: For TV shows, select specific seasons or "All Seasons".
-4. Confirm the request.
+## 4. Managing Requests
 
-## 4. Tracking Requests
+Navigate to the **Requests** tab to track your submissions.
 
-Navigate to the **My Requests** tab to see your history.
+* **Status Indicators**:
+  * **Pending Approval**: Waiting for admin review.
+  * **Processing**: Approved and sent to Sonarr/Radarr.
+  * **Available**: Downloaded and ready to watch on Plex.
+  * **Declined**: Rejected by admin.
 
-* **Pending**: Requests awaiting admin approval.
-* **Approved**: Request is approved and processing/downloading.
-* **Available**: The media is ready to watch on your Plex server.
-* **Denied**: The request was rejected by an administrator.
+## 5. Issue Management
 
-## 5. Notifications
+Report and track defects in your media library (e.g., "Audio out of sync").
 
-The app supports push notifications to keep you updated.
+* **Reporting**: Navigate to a media item detail page and select "Report Issue" (if available).
+* **Tracking**: Go to the **Issues** tab to see all reports.
+  * Filter by **Open**, **Resolved**, or **All**.
+* **Actions**:
+  * **Resolve**: Mark an issue as fixed.
+  * **Reopen**: Reactivate a closed issue.
+  * **Comments**: View discussion threads (read-only in list view).
 
-* **Approval Alerts**: Get notified when your request is approved.
-* **Availability**: Get notified when the media is downloaded and ready to watch.
-* *Note: Notifications require Google Play Services on your device.*
+## 6. Settings
 
-## 6. Offline Mode
+Access **Settings** from the Profile tab.
 
-The app caches data locally.
+### Appearance
 
-* You can browse previously viewed content even when offline.
-* New requests will queue and sync when you regain connectivity.
+* **Theme**: Switch between **Light**, **Dark**, or **System Default** modes.
+
+### Notifications
+
+Configure push alerts for:
+
+* **Request Approved**
+* **Media Available**
+* **Request Declined**
+
+### Security
+
+* **Biometric Authentication**: Enable to require Fingerprint/Face ID when opening the app.
+
+### Request Defaults
+
+Set your preferred parameters to skip the configuration step:
+
+* **Default Movie Profile**
+* **Default TV Profile**
+
+### Server
+
+* **Manage Servers**: Switch between multiple Overseerr instances or update the current connection.
+
+## 7. Advanced Features
+
+### Deep Links
+
+The app supports deep linking for automation and notifications:
+
+* `lusk://auth`: Handles user authentication callbacks.
+* `lusk://setup?server=<URL>`: Auto-configure server URL.
+* `lusk://request`: Opens the Requests tab (used by "New Request" notifications).
+
+### Offline Support
+
+* The app caches browsing data, allowing you to view previously loaded content without an internet connection.
