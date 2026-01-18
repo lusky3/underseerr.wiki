@@ -1,10 +1,10 @@
 # Development Setup Guide
 
-Follow these steps to set up your environment and run the Overseerr application.
+Follow these steps to set up your environment and run the Underseerr application.
 
 ## Prerequisites
 
-1. **JDK 24+**: Ensure you have a compatible Java Development Kit installed (we recommend using [sdkman](https://sdkman.io/) with the provided `.sdkmanrc`).
+1. **JDK 17+**: Ensure you have a compatible Java Development Kit installed (JDK 17 or newer is recommended).
 2. **Android Studio**: Install the latest stable version of Android Studio (Ladybug or newer recommended).
 3. **Git**: For version control.
 

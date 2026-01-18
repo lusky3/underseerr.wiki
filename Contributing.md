@@ -1,6 +1,6 @@
 # Contributing Guidelines
 
-Thank you for considering contributing to the Overseerr Android Client!
+Thank you for considering contributing to Underseerr!
 
 ## Getting Started
 
@@ -48,7 +48,3 @@ We follow the **Conventional Commits** specification. This allows us to automati
 3. Run lint: `./gradlew lintDebug`.
 4. Open a Pull Request against the `main` branch.
 5. Provide a clear description of your changes.
-
-## Security
-
-Please see our [Security Policy](https://github.com/lusky3/overseerr-requests/blob/main/SECURITY.md) for details on reporting vulnerabilities.

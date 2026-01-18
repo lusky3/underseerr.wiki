@@ -1,6 +1,6 @@
-# Welcome to the Overseerr Android Client Wiki
+# Welcome to the Underseerr Wiki
 
-This is the official documentation for the **Overseerr Android Client**, a native mobile application for [Overseerr](https://overseerr.dev/), built using modern Android and Kotlin technologies.
+This is the official documentation for **Underseerr**, a native mobile application for [Overseerr](https://overseerr.dev/), built using modern Android and Kotlin technologies.
 
 ## 🚀 Getting Started
 
@@ -13,9 +13,7 @@ This is the official documentation for the **Overseerr Android Client**, a nativ
 * **[CI/CD Workflows](CI_CD)**: Details on our GitHub Actions pipelines for testing and deployment.
 * **[Troubleshooting](Troubleshooting)**: Solutions for common build and configuration issues.
 
-## 📱 Features & Usage
-
-For a detailed walkthrough, see the **[User Guide](User_Guide)**.
+## 📱 Features
 
 * **Request Management**: Browse and request movies and TV shows.
 * **Native Performance**: Built with Kotlin and Jetpack Compose for a smooth user experience.
