@@ -1,6 +1,6 @@
 # User Guide
 
-This guide describes the complete feature set of the Overseerr Android Client.
+This guide describes the complete feature set of Underseerr.
 
 ## 1. Setup & Authentication
 
@@ -10,7 +10,7 @@ There are two ways to connect your Overseerr instance:
 
 * **Manual Entry**: Enter your Overseerr URL (e.g., `https://overseerr.example.com`) on the welcome screen.
 * **Deep Linking**: Click a structured link to auto-configure the app.
-  * Format: `lusk://setup?server=https://your-domain.com`
+  * Format: `underseerr://setup?server=https://your-domain.com`
 
 ### Authentication
 
@@ -95,9 +95,9 @@ Set your preferred parameters to skip the configuration step:
 
 The app supports deep linking for automation and notifications:
 
-* `lusk://auth`: Handles user authentication callbacks.
-* `lusk://setup?server=<URL>`: Auto-configure server URL.
-* `lusk://request`: Opens the Requests tab (used by "New Request" notifications).
+* `underseerr://auth`: Handles user authentication callbacks.
+* `underseerr://setup?server=<URL>`: Auto-configure server URL.
+* `underseerr://request`: Opens the Requests tab (used by "New Request" notifications).
 
 ### Offline Support
 
