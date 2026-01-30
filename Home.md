@@ -6,6 +6,7 @@ This is the official documentation for **Underseerr**, a native mobile applicati
 
 * **[Setup Guide](Setup)**: Steps to configure your development environment and build the app.
 * **[User Guide](User_Guide)**: Learn how to use the app feature by feature.
+* **[Push Notifications](Push_Notifications)**: How to set up your own notification backend.
 * **[Architecture](Architecture)**: Understand the technical design, including Kotlin Multiplatform and Jetpack Compose.
 * **[Contributing](Contributing)**: Guidelines for code style, commits, and submitting pull requests.
 
