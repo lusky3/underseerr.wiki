@@ -45,6 +45,14 @@ Triggered on: `push` to `main` and `pull_request`.
 
 * **Analysis**: Reports code quality metrics to SonarCloud.
 
+### 5. Website Deployment (`deploy-website.yml`)
+
+Triggered on: `push` to `main` with changes in `website/` folder.
+
+**Jobs:**
+
+* **Deploy**: Deploys the static landing page to GitHub Pages.
+
 ## Secrets & Variables
 
 | Name | Type | Description |

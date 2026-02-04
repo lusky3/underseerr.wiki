@@ -11,8 +11,8 @@ Follow these steps to set up your environment and run the Underseerr application
 ## Cloning the Repository
 
 ```bash
-git clone https://github.com/lusky3/overseerr-requests.git
-cd overseerr-requests
+git clone https://github.com/lusky3/underseerr.git
+cd underseerr
 ```
 
 ## Configuration

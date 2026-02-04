@@ -12,13 +12,23 @@ We recommend **Cloudflare Workers** as the easiest and most cost-effective metho
 
 ## 🚀 Two Versions Available
 
-### 1. Hosted Relay (Underseerr Pro)
+### 1. Hosted Relay (Underseerr Premium)
 
-Located in `/pro-backend`. This includes features like subscription gating, D1 database support, and automated GitHub deployment via `.github/workflows/deploy-pro-backend.yml`.
+ The easiest way to get push notifications.
 
-### 2. Self-Hosted Relay (Community)
+- **Zero Configuration**: No code to deploy or servers to manage.
+- **Secure**: Uses our managed relay infrastructure.
+- **Requirement**: requires an active **Underseerr Premium** subscription (Monthly or Annual).
 
-Located in `/notification-relay`. A lightweight version for individual users. Deployment is **manual** and does not use GitHub Actions by default.
+ Simply go to **Settings > Notification Server** and select **Default (Hosted)**.
+
+### 2. Self-Hosted Relay (Free)
+
+ For users who prefer full control and zero cost.
+
+- **Private**: You host your own backend on Cloudflare.
+- **Free**: Uses Cloudflare's generous free tier.
+- **Setup**: Requires manual deployment (approx. 10-15 mins).
 
 ## 🛠 Self-Hosting the Community Relay
 

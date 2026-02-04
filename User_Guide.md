@@ -64,23 +64,47 @@ Access **Settings** from the Profile tab.
 
 ### Appearance
 
-* **Theme**: Switch between **Light**, **Dark**, or **System Default** modes.
+* **Theme**: Switch between **Light**, **Dark**, **System Default**, or the exclusive **Vibrant** theme.
+* **Vibrant Customization** (Premium):
+  * Select a distinct **Gradient Direction** (Vertical, Horizontal, Diagonal).
+  * Fine-tune colors for specific UI elements.
+
+### Home Screen
+
+* **Customize Sections**: Toggle visibility of specific rows on your dashboard (e.g., Trending, Watchlist, Popular).
 
 ### Notifications
 
-Configure push alerts for:
+ Support for both hosted and self-hosted notification backends:
+
+* **Default (Hosted)**: (Premium) Secure, zero-config relay managed by the Underseerr team.
+* **Custom**: (Free) Connect to your own self-hosted Cloudflare Worker.
+
+ Configure push alerts for:
 
 * **Request Approved**
 * **Media Available**
+* **Request Pending Approval** (Admin only)
 * **Request Declined**
+* **Issue Reported**
 
 ### Security
 
 * **Biometric Authentication**: Enable to require Fingerprint/Face ID when opening the app.
 
+### Subscription
+
+ Unlock the full potential of Underseerr with a **Premium Subscription**:
+
+* **Host-Free Notifications**: Use our secure relay instead of setting up your own.
+* **Vibrant Theme**: Unlock the beautiful, gradient-based dynamic theme.
+* **Support Development**: Contribute to the ongoing maintenance of the project.
+
+ Manage your subscription (Monthly/Annual) directly in **Settings**.
+
 ### Request Defaults
 
-Set your preferred parameters to skip the configuration step:
+ Set your preferred parameters to skip the configuration step:
 
 * **Default Movie Profile**
 * **Default TV Profile**
