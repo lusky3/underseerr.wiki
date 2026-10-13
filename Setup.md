@@ -4,8 +4,8 @@ Follow these steps to set up your environment and run the Underseerr application
 
 ## Prerequisites
 
-1. **JDK 17+**: Ensure you have a compatible Java Development Kit installed (JDK 17 or newer is recommended).
-2. **Android Studio**: Install the latest stable version of Android Studio (Ladybug or newer recommended).
+1. **JDK 21**: The Gradle daemon toolchain is pinned to Java 21 (`gradle/gradle-daemon-jvm.properties`), matching CI. If no JDK 21 is installed, Gradle can provision one automatically.
+2. **Android Studio**: Install a recent stable version that supports Android Gradle Plugin 9.3 and compile SDK 37 (the versions this project builds with).
 3. **Git**: For version control.
 
 ## Cloning the Repository
